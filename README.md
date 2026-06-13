@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Best Laptop Shop in Tirupati | SSV LAPTOPS SALES & SERVICES</title><meta name="description" content="Buy best laptops in Tirupati at low price. HP, Dell, Lenovo available."><style>  body{  font-family:Arial;  margin:0;
 
-background:#f2f2f2;
+background:#f2f2f2f2;
 
 }
 
